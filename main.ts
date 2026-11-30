@@ -1,4 +1,4 @@
-const CLIP = 200000000n; // 200 USDC in quote units (scale 6)
+const CLIP = 150000000n; // 150 USDC in quote units (scale 6)
 
 let priceScale = 5;
 let qtyScale = 8;
